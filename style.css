@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: linear-gradient(135deg, #0b0f2a, #1a1f4b);
+    color: white;
+}
+
+/* Main container */
+.container {
+    margin: 60px auto;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid #e62429; /* Spider-Man red */
+    box-shadow: 0 0 20px rgba(230, 36, 41, 0.5);
+}
+
+/* Inputs, buttons, select */
+button, input, select {
+    margin: 10px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #1e90ff; /* Spidey blue */
+    font-size: 14px;
+    transition: 0.2s ease;
+    background-color: #111;
+    color: white;
+}
+
+/* Button */
+button {
+    background: #e62429; /* Spider red */
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #b71c1c;
+    transform: scale(1.05);
+}
+
+/* Input focus */
+input:focus, select:focus {
+    outline: none;
+    border-color: #1e90ff;
+    box-shadow: 0 0 10px #1e90ff;
+}
+
+/* Hover box */
+#hoverBox {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #1e90ff;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+#hoverBox:hover {
+    background: rgba(230, 36, 41, 0.2);
+    box-shadow: 0 0 15px #e62429;
+}
+
+/* Output */
+#output {
+    margin-top: 20px;
+    padding: 12px;
+    border: 1px dashed #1e90ff;
+    border-radius: 8px;
+    min-height: 50px;
+    background: rgba(0, 0, 0, 0.4);
+}
